@@ -16,9 +16,9 @@ Credits:
 - Orochii, Iriliane, Knuxxie, Josh (hasnopants), Compa: Special thanks/testing.
 
 Social/contact:
-https://ko-fi.com/filler
-https://www.youtube.com/@mjlF95
-https://discord.gg/WPkMDuqUkW
+- https://ko-fi.com/filler
+- https://www.youtube.com/@mjlF95
+- https://discord.gg/WPkMDuqUkW
 
 
 ---------------
