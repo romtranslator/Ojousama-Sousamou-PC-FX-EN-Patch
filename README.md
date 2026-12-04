@@ -9,11 +9,11 @@ Release date: December 4, 2026
 Website: https://mattsmessyroom.com/projects/ojousama-sousamou/
 
 Credits:
-Filler: Translation, graphics, editing, playtesting.
-Codex (AI): Technical implementation, script insertion, editing, additional translation.
-EsperKnight: Initial work, script dump.
-Nightwolve, Yuvi, Gameblabla: Special thanks/tools.
-Orochii, Iriliane, Knuxxie, Josh (hasnopants), Compa: Special thanks/testing.
+- Filler: Translation, graphics, editing, playtesting.
+- Codex (AI): Technical implementation, script insertion, editing, additional translation.
+- EsperKnight: Initial work, script dump.
+- Nightwolve, Yuvi, Gameblabla: Special thanks/tools.
+- Orochii, Iriliane, Knuxxie, Josh (hasnopants), Compa: Special thanks/testing.
 
 Social/contact:
 https://ko-fi.com/filler
