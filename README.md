@@ -1,6 +1,3 @@
-# Ojousama-Sousamou-PC-FX-EN-Patch
-An unofficial English language translation patch for the PC-FX version of Debutante Detective Corps/Ojousama Sousamou.
-
 ----------------------------
 Debutante Detective Corps (Ojousama Sousamou) (PC-FX)
 お嬢様捜査網
